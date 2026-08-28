@@ -1,0 +1,16 @@
+# Build output
+/target/
+
+# IDE files
+/.settings/
+/.project
+/.classpath
+*.iml
+
+# Maven
+.mvn/
+mvnw.cmd
+mvnw
+
+# Logs
+*.log
